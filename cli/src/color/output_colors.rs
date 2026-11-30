@@ -48,9 +48,12 @@ impl OutputColors {
 			if !matches!(
 				key.as_str(),
 				"number"
-					| "string" | "identifier"
-					| "keyword" | "built-in-function"
-					| "date" | "other"
+					| "string"
+					| "identifier"
+					| "keyword"
+					| "built-in-function"
+					| "date"
+					| "other"
 			) {
 				eprintln!("Warning: ignoring unknown configuration setting `colors.{key}`");
 			}
