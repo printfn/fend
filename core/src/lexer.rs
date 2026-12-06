@@ -627,7 +627,8 @@ fn parse_unicode_escape(chars_iter: &mut std::str::CharIndices<'_>) -> FResult<c
 	if chars_iter
 		.next()
 		.ok_or(FendError::UnterminatedStringLiteral)?
-		.1 != '{'
+		.1
+		!= '{'
 	{
 		return Err(FendError::InvalidUnicodeEscapeSequence);
 	}

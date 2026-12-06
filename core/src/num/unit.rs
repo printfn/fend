@@ -413,10 +413,7 @@ impl Value {
 			return Ok(true);
 		}
 		let (hashmap, _scale) = self.unit.to_hashmap_and_scale(int)?;
-		if hashmap.is_empty() {
-			return Ok(true);
-		}
-		Ok(false)
+		Ok(hashmap.is_empty())
 	}
 
 	pub(crate) fn is_unitless_one<I: Interrupt>(&self, int: &I) -> FResult<bool> {
