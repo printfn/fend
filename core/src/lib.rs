@@ -125,7 +125,7 @@ impl FendResult {
 	}
 
 	#[must_use]
-	#[deprecated(note = "use `output_is_empty()` instead")]
+	#[deprecated(note = "use `output_is_empty()` instead", since = "1.5.7")]
 	pub fn is_unit_type(&self) -> bool {
 		self.output_is_empty()
 	}
@@ -174,7 +174,7 @@ enum OutputMode {
 }
 
 /// An exchange rate handler.
-#[deprecated(note = "Use `ExchangeRateFnV2` instead")]
+#[deprecated(note = "Use `ExchangeRateFnV2` instead", since = "1.5.7")]
 pub trait ExchangeRateFn {
 	/// Returns the value of a currency relative to the base currency.
 	/// The base currency depends on your implementation. fend-core can work
@@ -183,7 +183,10 @@ pub trait ExchangeRateFn {
 	/// # Errors
 	/// This function errors out if the currency was not found or the
 	/// conversion is impossible for any reason (HTTP request failed, etc.)
-	#[deprecated(note = "Use `ExchangeRateFnV2::relative_to_base_currency` instead")]
+	#[deprecated(
+		note = "Use `ExchangeRateFnV2::relative_to_base_currency` instead",
+		since = "1.5.7"
+	)]
 	fn relative_to_base_currency(
 		&self,
 		currency: &str,
@@ -475,7 +478,7 @@ impl Context {
 	}
 
 	/// Set a handler function for loading exchange rates.
-	#[deprecated(note = "Use `set_exchange_rate_handler_v2` instead")]
+	#[deprecated(note = "Use `set_exchange_rate_handler_v2` instead", since = "1.5.7")]
 	#[allow(deprecated)]
 	pub fn set_exchange_rate_handler_v1<T: ExchangeRateFn + 'static + Send + Sync>(
 		&mut self,
