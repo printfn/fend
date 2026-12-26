@@ -5362,6 +5362,14 @@ fn sqft() {
 }
 
 #[test]
+fn square_and_cubic_decimeters() {
+	test_eval("5 sqdm to cm^2", "500 cm^2");
+	test_eval("5 dm2 to cm^2", "500 cm^2");
+	test_eval("5 cbdm to cm^3", "5000 cm^3");
+	test_eval("5 dm3 to cm^3", "5000 cm^3");
+}
+
+#[test]
 fn modulo() {
 	for a in 0..30 {
 		for b in 1..30 {
