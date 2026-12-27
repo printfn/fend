@@ -2522,6 +2522,14 @@ fn newton_subtraction() {
 }
 
 #[test]
+fn newton_to_dyne() {
+	test_eval("1 newton to dyne", "100000 dynes");
+	test_eval("1 dyne to newtons", "0.00001 newtons");
+	test_eval("1 N to dyn", "100000 dyns");
+	test_eval("1 gal to gallons", "1 gallon");
+}
+
+#[test]
 fn joule_subtraction() {
 	test_eval("1 J - 1 kg m^2 s^-2 + 1 kg / (m^-2 s^2)", "1 J");
 }

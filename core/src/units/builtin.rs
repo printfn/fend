@@ -573,7 +573,7 @@ const COMMON_PHYSICAL_UNITS: &[UnitTuple] = &[
 
 const CGS_UNITS: &[UnitTuple] = &[
 	("gal", "gals", "cm/s^2", "acceleration"),
-	("dyne", "dynes", "g*gal", "force"),
+	("dyne", "dynes", "g*cm/s^2", "force"),
 	("erg", "ergs", "g*cm^2/s^2", "work, energy"),
 	("barye", "baryes", "g/(cm*s^2)", "pressure"),
 	("poise", "poises", "g/(cm*s)", ""),
